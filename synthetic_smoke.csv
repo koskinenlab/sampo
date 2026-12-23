@@ -1,0 +1,3 @@
+date,patient_id,text
+2000-01-01,SYNTHETIC_N1,"Fictional neonatal test only. Vastasyntyneellä todettiin epileptinen kohtaus. Apgar 7/9. MRI: vasemman keskimmäisen aivovaltimon alueen valtimoinfarkti (AIS)."
+2000-01-02,SYNTHETIC_N2,"Fictional neonatal test only. Ei kohtauksia. Apgar-pisteitä ei ole kirjattu. MRI: periventrikulaarinen laskimoinfarkti (PVI)."
