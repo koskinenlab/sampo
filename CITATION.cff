@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+type: software
+title: "SAMPO: Secure Abstraction & Mining of Patient Observations"
+message: >-
+  Cite the software version used and the associated manuscript,
+  “Uncertainty-aware extraction of clinical findings from Finnish EHRs using
+  open large language models”. Jussi V Leinonen and Juha Knuuttila contributed
+  equally as co-first authors of the manuscript.
+license: MIT
+authors:
+  - family-names: Leinonen
+    given-names: Jussi V
+    affiliation: "Bayer Oy, Espoo, Finland"
+    orcid: "https://orcid.org/0000-0001-8127-078X"
+  - family-names: Knuuttila
+    given-names: Juha
+    affiliation: "Bayer Oy, Espoo, Finland"
+    orcid: "https://orcid.org/0000-0002-4409-9626"
+  - family-names: Pamilo
+    given-names: Siina
+    affiliation: "New Children’s Hospital, Helsinki University Hospital (HUS), Helsinki, Finland"
+    orcid: "https://orcid.org/0009-0006-2398-4913"
+  - family-names: Kurki
+    given-names: Samu
+    affiliation: "Bayer Oy, Espoo, Finland"
+    orcid: "https://orcid.org/0000-0002-7531-0957"
+  - family-names: Koskinen
+    given-names: Miika
+    affiliation: >-
+      New Children’s Hospital and Diagnostic Center, Helsinki University Hospital
+      (HUS), Helsinki, Finland; Faculty of Medicine, University of Helsinki, Helsinki, Finland
+    orcid: "https://orcid.org/0000-0002-7267-5811"

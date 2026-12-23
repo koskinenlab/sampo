@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+.env
+.env.*
+data/*
+!data/input_records_template.csv
+!data/synthetic_smoke.csv
+!data/synthetic_pediatric.csv
+!data/synthetic_adult.csv
+output/*
+!output/example_results.csv
+model/*
+!model/README.txt
+validation_reports/
+finetuning/adapters/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.jsonl
+.sampo-recovery-*/
+/handoff/
+/JAMIO-*.pdf
+/smoke-results/
+# Private provenance copies, not public release content:
+/no_release/
+# Also protect originals if they are accidentally copied back to the root:
+/Final_llm_engine-0_1.py
+/setup_environment_221126.sh
+/setup_environment_230226.sh

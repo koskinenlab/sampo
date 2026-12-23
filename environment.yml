@@ -1,0 +1,19 @@
+# Candidate Linux/H100 inference environment based on the post-run capture.
+# Direct dependencies are pinned; this is NOT a solved transitive lockfile.
+# Verify a clean install and standalone model inference to certify this environment.
+name: sampo
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10.22
+  - pytorch=2.5.1
+  - pytorch-cuda=12.4
+  - numpy=2.2.6
+  - pandas=2.3.3
+  - scikit-learn=1.7.2
+  - transformers=4.55.2
+  - accelerate=1.14.0
+  - pydantic=2.13.5
